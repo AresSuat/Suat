@@ -1,0 +1,3 @@
+pymodbus[serial]
+pyserial
+click
